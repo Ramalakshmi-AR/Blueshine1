@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blueshine Cleaning</title>
+  <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+<script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ 
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto';font-size: 22px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0056B3;
+      padding: 12px 40px;
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      color: rgb(2, 2, 69);
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .navbar .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .navbar .nav-links li {
+      margin: 0 15px;
+    }
+
+    .navbar .nav-links a {
+      text-decoration: none;
+      color: rgb(2, 2, 65);
+      font-size: 20px;
+      padding: 6px 8px;
+      transition: 0.3s;
+    }
+
+    .navbar .nav-links a:hover,
+    .navbar .nav-links a.active {
+      color:white;
+    }
+
+
+    .search-box {
+      position: relative;
+    }
+
+    .search-box input {
+      padding: 6px 35px 6px 12px;
+      border: none;
+      border-radius: 20px;
+      font-size: 20px;
+    }
+
+    .search-box button {
+      position: absolute;
+      right: 5px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #333;
+      font-size: 16px;
+    }
+
+
+    .hero {
+      width: 100%;
+      height: 500px;
+      background: url(27.jpg) no-repeat center center/cover;
+    }
+
+    .heading {
+      text-align: center;
+      font-size: 30px;
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .content h2 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .content p {
+      font-size: 26px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0056d2;
+      color: #fff;
+      font-size: 16px;
+      font-weight: bold;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #003c99;
+    }
+
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .picture{
+        display:flex;
+        flex-wrap: wrap;
+      gap: 50px;
+      justify-content: center;
+      flex-direction: row;
+
+    }
+
+     .picture1{
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        flex-wrap: wrap;
+      gap: 50px;
+      justify-content: center;
+      
+    }
+
+    .picture img{
+         width: 300px;
+      height: auto;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      
+    }
+
+     .picture1 img{
+         width: 300px;
+      height: auto;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      
+    }
+    .images img {
+      width: 250px;
+      height: auto;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .ct{
+        width:350px;
+        height:350px;
+        margin-top:-50px;
+        margin-bottom:50px;
+    }
+
+    .ct1{
+        width:550px;
+        height:550px;
+       
+    }
+    @media(max-width: 768px) {
+      .content,picture {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .images,picture {
+        justify-content: center;
+      }
+      .navbar,ul{
+        flex-direction: column;
+      }
+      .hero{
+        width:400px;
+      }
+    }
+
+
+     .features-section h2 {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 40px;
+      text-align:center;
+    }
+
+    .features-container {
+      display: flex;
+      justify-content: center;
+      /* gap: 10px; */
+      flex-wrap: wrap;
+    }
+
+    .feature-card {
+      background: #fff;
+
+      border-radius: 12px;
+      width: 250px;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-card img {
+      width: 100px;
+      height: 100px;
+            border:1px solid black;
+      margin-bottom: 15px;
+      padding: 15px;
+      border-radius: 12px;
+      background: #f7f7f7;
+    }
+
+    .feature-card h3 {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      font-size: 20px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 900px) {
+      .features-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+
+    .choose-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 50px 8%;
+    }
+
+    .choose-text {
+      flex: 1 1 55%;
+    }
+
+    .choose-text h2 {
+      font-size: 26px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .choose-text h3 {
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 20px;
+      margin-bottom: 5px;
+    }
+
+    .choose-text p {
+      font-size: 17px;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .choose-images {
+      flex: 1 1 40%;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .choose-images img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+
+    @media (max-width: 900px) {
+      .choose-section {
+        flex-direction: column;
+      }
+      .choose-text, .choose-images {
+        flex: 1 1 100%;
+      }
+      .choose-images {
+        margin-top: 20px;
+      }
+    }
+
+     .reasons-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 50px 8%;
+    }
+
+    .reasons-text {
+      flex: 1 1 55%;
+    }
+
+    .reasons-text h2 {
+      font-size: 26px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .reasons-text ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+
+    .reasons-text ul li {
+      margin-bottom: 12px;
+      font-size: 17px;
+      color: #333;
+    }
+
+    .reasons-image {
+      flex: 1 1 40%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .reasons-image img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+ 
+    @media (max-width: 900px) {
+      .reasons-section {
+        flex-direction: column;
+      }
+      .reasons-text, .reasons-image {
+        flex: 1 1 100%;
+      }
+      .reasons-image {
+        margin-top: 20px;
+      }
+    }
+
+    
+
+    .promo-container {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #f9f9f9;
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  align-items: center;
+  justify-content: center;
+}
+
+.promo-left, .promo-right {
+  flex: 1 1 400px;
+  padding: 20px;
+}
+
+.video-thumbnail {
+  position: relative;
+  max-width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.video-thumbnail img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  color: white;
+  background-color: rgba(255, 0, 0, 0.8);
+  border-radius: 50%;
+  padding: 12px 18px;
+  cursor: pointer;
+}
+
+.promo-right h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.promo-right h3 {
+  font-size: 28px;
+  color: #0077cc;
+  margin-bottom: 20px;
+}
+
+.promo-right p {
+  font-size: 20px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.book-btn {
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #005fa3;
+}
+    footer {
+      background: #fff;
+      padding: 30px 40px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+    }
+
+    footer .top {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      gap: 10px;
+    }
+
+    footer .top img {
+      width: 100px;
+      height: 100px;
+    }
+
+    footer .columns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 60px;
+      margin-bottom: 20px;
+    }
+
+    footer .columns div {
+      min-width: 150px;
+    }
+
+    footer h4 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer ul li {
+      margin-bottom: 6px;
+    }
+
+    footer ul li a {
+      text-decoration: none;
+      color: #5b5a5a;
+      font-size: 24px;
+    }
+
+    footer ul li a:hover {
+      text-decoration: underline;
+    }
+
+    
+    .social {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .social a {
+      color: #5a5858;
+      font-size: 18px;
+    }
+
+    .apps {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .apps img {
+      height: 40px;
+      cursor: pointer;
+    }
+
+  
+    .bottom {
+      margin-top: 20px;
+      font-size: 18px;
+      text-align: center;
+      color: #555;
+    }
+
+    .message{
+        font-size: 26px;
+        text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+   <nav class="navbar">
+    <div class="logo"><img src="logo.png">Blueshine</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="service.html" class="active">Services</a></li>
+      <li><a href="about.html">About us</a></li>
+      <li><a href="contact.html" >Contact</a></li>
+      <li><a href="project.html">Project</a></li>
+    </ul>
+    <div class="search-box">
+      <input type="text" placeholder="Search Here...">
+      <button><i class="fa fa-search"></i></button>
+    </div>
+   <a href="login.html"> <i class="fa fa-user" aria-hidden="true" style="color:white;"></i></a>
+  </nav>
+  <div class="hero"></div><br><br>
+
+  <p class="message">"Built on trust, driven by quality<br>We clean every space like it's our own</p>
+<br><br><br>
+
+  
+ <div class="content">
+      <div>
+ <h2>About Blueshine</h2>
+      <h3>Bringing Clean, Comfort, and Care Together</h3>
+      <p>
+        We are a team of passionate cleaning experts who take pride in delivering 
+        the highest standard of service. With years of experience in the industry, 
+        we’ve perfected our cleaning methods to ensure every job is done right.
+      </p>
+      </div>
+
+      <div class="images">
+        <img src="16.jpg" alt="Cleaning tools">
+        
+      </div>
+      
+    </div>
+  </div><br><br><br><br>
+
+  
+  <div class="picture">
+        <img src="4.jpg" alt="Cleaning tools">
+        <img src="51.jpg" alt="Cleaning tools" class="ct">
+        <img src="13.jpg" alt="Cleaning tools" class="ct1"></div>
+
+<br><br>
+        <section class="features-section">
+    <h2>Our Services</h2>
+    <div class="features-container">
+
+  
+      <div class="feature-card">
+        <img src="40.png" alt="Professional Team">
+        <h3>Select your service</h3>
+        
+        
+      </div>
+
+    
+      <div class="feature-card">
+        <img src="41.png" alt="On Time Service">
+        <h3>Provide Details</h3>
+        
+      </div>
+
+   
+      <div class="feature-card">
+        <img src="42.png" alt="Transparent Pricing">
+        <h3>Get professsional cleaner</h3>
+        
+      </div>
+
+    
+      <div class="feature-card">
+        <img src="43.png" alt="Eco Friendly">
+        <h3>Pay Securely</h3>
+        
+      </div>
+
+      <div class="feature-card">
+        <img src="44.png" alt="Eco Friendly">
+        <h3>Relax & Enjoy</h3>
+        
+      </div>
+
+    </div>
+  </section>
+
+    <section class="choose-section">
+
+    <div class="choose-text">
+      <h2>Why Choose BlueShine?</h2>
+
+      <h3>1. Trusted Professionals</h3>
+      <p>Our team is fully vetted, trained, and committed to the highest standards of care.</p>
+
+      <h3>2. Spotless Results, Every Time</h3>
+      <p>From top to bottom, we clean with precision and pride.</p>
+
+      <h3>3. Customized Cleaning Plans</h3>
+      <p>Flexible services tailored to fit your schedule and needs.</p>
+
+      <h3>4. Eco-Friendly Products</h3>
+      <p>Safe for your family, pets, and the environment.</p>
+
+      <h3>5. Reliable & Punctual</h3>
+      <p>We show up on time and deliver what we promise — no shortcuts.</p>
+
+      <h3>6. Transparent Pricing</h3>
+      <p>No hidden fees, just honest service and clear commmunication.</p>
+    </div>
+
+  
+    <div class="choose-images">
+      <img src="12.jpg" alt="Trusted cleaners">
+      <img src="19.jpg" alt="Happy cleaning team">
+    </div>
+  </section>
+
+
+<br><br>
+
+  <div class="picture1">
+        <img src="31.jpg" alt="Cleaning tools">
+        <img src="37.jpg" alt="Cleaning tools" class="ct">
+        <img src="23.jpg" alt="Cleaning tools" class="ct1"></div>
+
+<br><br>
+
+
+<section class="reasons-section">
+   
+    <div class="reasons-text">
+      <h2>Top Six Reasons to Trust Us</h2>
+      <ul>
+        <li>Our experienced staff deliver impeccable results with attention to detail.</li>
+        <li>We tailor our services to meet your unique needs and preferences.</li>
+        <li>Safe and sustainable cleaning solutions for home and environment.</li>
+        <li>Punctual, dependable, and fully vetted professionals you can trust.</li>
+        <li>We’re not done until you’re happy — your satisfaction is our priority!</li>
+        <li>Transparent pricing that fits your budget, with no surprises.</li>
+      </ul>
+    </div>
+    <div class="reasons-image">
+      <img src="34.jpg" alt="Cleaning mirror">
+    </div>
+  </section>
+  
+
+  <div class="promo-container">
+  <div class="promo-left">
+    <div class="video-thumbnail">
+     <a href="https://www.youtube.com/shorts/EfaeLTarQhI"><img src="youtube.png" alt="Cleaning Video Thumbnail"></a>
+      
+    </div>
+  </div>
+  <div class="promo-right">
+    <h2>Video Tour</h2>
+    <h3>Shine Brighter with Our Expert</h3>
+    <p>
+      We are a team of passionate cleaning experts who take pride in delivering the highest standard of service.
+      With years of experience in the industry, we've developed proven cleaning methods to ensure every job is done right.
+    </p>
+    <button class="book-btn">Book Service Now</button>
+  </div>
+</div>
+
+
+  <footer>
+    <div class="top">
+      <img src="logo-footer1.png" alt="Logo">
+      <span><b>Blueshine</b><br>© 2025 Blueshine Limited</span>
+    </div>
+
+    <div class="columns">
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Customer experience</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Team</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact us</h4>
+        <ul>
+          <li><a href="#">Help & Support</a></li>
+          <li><a href="#">Partner with us</a></li>
+          <li><a href="#">Ride with us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Available in</h4>
+        <ul>
+          <li><a href="#">Coimbatore</a></li>
+          <li><a href="#">Bengaluru</a></li>
+          <li><a href="#">Chennai</a></li>
+          <li><a href="#">Kolkata</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Cookie policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#">Location</a></li>
+          <li><a href="#">Email</a></li>
+          <li><a href="#">Social Media</a></li>
+        </ul>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="apps">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+    </div>
+
+    <div class="bottom">
+      For better experience , download the app now
+    </div>
+  </footer>
+
+
+</body>
+</html>

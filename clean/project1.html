@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blueshine Cleaning</title>
+  <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+<script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+ 
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto';font-size: 22px;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0056B3;
+      padding: 12px 40px;
+    }
+
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      color: rgb(2, 2, 69);
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .navbar .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .navbar .nav-links li {
+      margin: 0 15px;
+    }
+
+    .navbar .nav-links a {
+      text-decoration: none;
+      color: rgb(2, 2, 65);
+      font-size: 20px;
+      padding: 6px 8px;
+      transition: 0.3s;
+    }
+
+    .navbar .nav-links a:hover,
+    .navbar .nav-links a.active {
+      color:white;
+    }
+
+
+    .search-box {
+      position: relative;
+    }
+
+    .search-box input {
+      padding: 6px 35px 6px 12px;
+      border: none;
+      border-radius: 20px;
+      font-size: 20px;
+    }
+
+    .search-box button {
+      position: absolute;
+      right: 5px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #333;
+      font-size: 16px;
+    }
+
+
+    .hero {
+      width: 100%;
+      height: 500px;
+      background: url(25.jpg) no-repeat center center/cover;
+    }
+
+     .cleaning-section {
+      text-align: center;
+      padding: 50px 8%;
+    }
+
+    .cleaning-section .quote {
+      font-size: 28px;
+     
+      margin-bottom: 20px;
+    }
+
+    .cleaning-section h2 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    
+    .info-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .info-box h3 {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .info-box p {
+      font-size: 26px;
+      margin: 0;
+    }
+
+  
+    .before-after {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .before-after h3 {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .before-after img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    @media (max-width: 900px) {
+      .info-row {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+      .before-after {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .info-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+
+
+    .project-overview {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 50px 8%;
+      gap: 20px;
+    }
+
+    .project-text {
+      flex: 1 1 55%;
+    }
+
+    .project-text h2 {
+      font-size: 30px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .project-text p {
+      font-size: 26px;
+      color: #333;
+    }
+
+    .project-image {
+      flex: 1 1 40%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .project-image img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+  
+    @media (max-width: 900px) {
+      .project-overview {
+        flex-direction: column;
+      }
+      .project-image {
+        margin-top: 20px;
+      }
+    }
+   
+
+    .challenges-solutions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 50px 8%;
+      gap: 40px;
+    }
+
+    .column {
+      flex: 1 1 45%;
+    }
+
+    .column h2 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .column ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      font-size: 26px;
+      line-height: 1.8;
+      color: #333;
+    }
+
+
+    @media (max-width: 900px) {
+      .challenges-solutions {
+        flex-direction: column;
+      }
+      .column {
+        flex: 1 1 100%;
+      }
+    }
+
+
+     .testimonial {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px 8%;
+      gap: 30px;
+    }
+
+    .testimonial-text {
+      flex: 1 1 55%;
+    }
+
+    .testimonial-text h2 {
+      font-size: 30px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .testimonial-text p {
+      font-size: 24px;
+      line-height: 1.2;
+      text-align: center;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .testimonial-text strong {
+      display: block;
+      margin-top: 10px;
+      font-size: 26px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .testimonial-image {
+      flex: 1 1 40%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .testimonial-image img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    @media (max-width: 900px) {
+      .testimonial {
+        flex-direction: column;
+        text-align: center;
+      }
+      .testimonial-text {
+        flex: 1 1 100%;
+      }
+    }
+    footer {
+      background: #fff;
+      padding: 30px 40px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+    }
+
+    footer .top {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+      gap: 10px;
+    }
+
+    footer .top img {
+      width: 100px;
+      height: 100px;
+    }
+
+    footer .columns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 60px;
+      margin-bottom: 20px;
+    }
+
+    footer .columns div {
+      min-width: 150px;
+    }
+
+    footer h4 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    footer ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    footer ul li {
+      margin-bottom: 6px;
+    }
+
+    footer ul li a {
+      text-decoration: none;
+      color: #5b5a5a;
+      font-size: 24px;
+    }
+
+    footer ul li a:hover {
+      text-decoration: underline;
+    }
+
+    
+    .social {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .social a {
+      color: #5a5858;
+      font-size: 18px;
+    }
+
+    .apps {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .apps img {
+      height: 40px;
+      cursor: pointer;
+    }
+
+  
+    .bottom {
+      margin-top: 20px;
+      font-size: 18px;
+      text-align: center;
+      color: #555;
+    }
+
+    .message{
+        font-size: 26px;
+        text-align: center;
+    }
+
+    @media(max-width: 768px) {
+      .services-container {
+       flex-direction: column;
+        text-align: center;
+      }
+      .images,picture {
+        justify-content: center;
+      }
+      .navbar,ul{
+        flex-direction: column;
+      }
+      .hero{
+        width:400px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+   <nav class="navbar">
+    <div class="logo"><img src="logo.png">Blueshine</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="service.html" class="active">Services</a></li>
+      <li><a href="about.html">About us</a></li>
+      <li><a href="contact.html" >Contact</a></li>
+      <li><a href="project.html">Project</a></li>
+    </ul>
+    <div class="search-box">
+      <input type="text" placeholder="Search Here...">
+      <button><i class="fa fa-search"></i></button>
+    </div>
+   <a href="login.html"> <i class="fa fa-user" aria-hidden="true" style="color:white;"></i></a>
+  </nav>
+  <div class="hero"></div><br><br>
+
+
+
+  <section class="cleaning-section">
+  
+    <p class="quote">"From start to shine. <br> Our work speaks through spotless results."</p>
+
+   
+    <h2>Residential Cleaning</h2>
+
+ 
+    <div class="info-row">
+      <div class="info-box">
+        <h3>Client</h3>
+        <p>The Alvarez Family</p>
+      </div>
+      <div class="info-box">
+        <h3>Location</h3>
+        <p>Single-Family Home</p>
+      </div>
+      <div class="info-box">
+        <h3>Service Type</h3>
+        <p>One-Time Deep Cleaning</p>
+      </div>
+      <div class="info-box">
+        <h3>Duration</h3>
+        <p>8 Hours (Team of 4 Professionals)</p>
+      </div>
+    </div>
+
+    <div class="before-after">
+      <div>
+        <h3>BEFORE</h3>
+        <img src="22.jpg" alt="Before cleaning">
+      </div>
+      <div>
+        <h3>AFTER</h3>
+        <img src="20.jpg" alt="After cleaning">
+      </div>
+    </div>
+  </section>
+
+    <section class="project-overview">
+  
+    <div class="project-text">
+      <h2>Project Overview</h2>
+      <p>
+        The Alvarez family, a busy household with two young children and a large dog, 
+        reached out for a one-time deep cleaning service to prepare their home for a 
+        family reunion. Over time, regular cleaning tasks had fallen behind due to their 
+        demanding schedules, resulting in noticeable dirt, grime, and clutter accumulation 
+        in key areas.
+      </p>
+    </div>
+
+    <div class="project-image">
+      <img src="24.jpg" alt="Cleaning professional">
+    </div>
+  </section>
+
+
+   <section class="challenges-solutions">
+  
+    <div class="column">
+      <h2>Challenges</h2>
+      <ul>
+        <li>Cluttered space with poor organization</li>
+        <li>Outdated or mismatched furniture</li>
+        <li>Dull, stained, or damaged walls</li>
+        <li>Insufficient or harsh lighting</li>
+        <li>Worn-out bedding, curtains, or rugs</li>
+        <li>Lack of personal style or warmth</li>
+      </ul>
+    </div>
+
+  
+    <div class="column">
+      <h2>Solutions</h2>
+      <ul>
+        <li>Declutter and introduce smart storage (under-bed drawers, shelves, multipurpose furniture)</li>
+        <li>Repaint, refinish, or replace key furniture pieces for a cohesive look</li>
+        <li>Apply fresh paint or wallpaper to brighten and refresh the walls</li>
+        <li>Install layered lighting: ceiling lights, bedside lamps, and ambient accents</li>
+        <li>Replace textiles with coordinated, modern bedding, curtains, and rugs</li>
+        <li>Add decor like artwork, plants, mirrors, or personal touches to bring the room to life</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <section class="testimonial">
+    <div class="testimonial-text">
+      <h2>Our Service</h2>
+      <p>
+        "Absolutely love this service. They’re prompt, thorough, and friendly. 
+        I can trust them to clean my home exactly how I want it. Plus, they’re 
+        affordable and use safe, green products."
+      </p>
+      <strong>John Alvarez</strong>
+    </div>
+
+    <div class="testimonial-image">
+      <img src="10.jpg" alt="Happy Client">
+    </div>
+  </section>
+  
+
+  <footer>
+    <div class="top">
+      <img src="logo-footer1.png" alt="Logo">
+      <span><b>Blueshine</b><br>© 2025 Blueshine Limited</span>
+    </div>
+
+    <div class="columns">
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Customer experience</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Team</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact us</h4>
+        <ul>
+          <li><a href="#">Help & Support</a></li>
+          <li><a href="#">Partner with us</a></li>
+          <li><a href="#">Ride with us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Available in</h4>
+        <ul>
+          <li><a href="#">Coimbatore</a></li>
+          <li><a href="#">Bengaluru</a></li>
+          <li><a href="#">Chennai</a></li>
+          <li><a href="#">Kolkata</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Cookie policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#">Location</a></li>
+          <li><a href="#">Email</a></li>
+          <li><a href="#">Social Media</a></li>
+        </ul>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="apps">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+      <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store">
+    </div>
+
+    <div class="bottom">
+      For better experience , download the app now
+    </div>
+  </footer>
+
+
+</body>
+</html>

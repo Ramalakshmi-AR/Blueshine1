@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cleaning Service - Sign Up</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: flex;
+      height: 100vh;
+    }
+
+   
+    .left {
+      flex: 1;
+      background: url(10.jpg) no-repeat center center/cover;
+    }
+
+   
+    .right {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f4f6f9;
+    }
+
+    .signup-box {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+
+    .signup-box h2 {
+      margin-bottom: 20px;
+      color: #003580;
+    }
+
+    .signup-box input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      transition: border 0.3s;
+    }
+
+    .signup-box input:focus {
+      border-color: #003580;
+    }
+
+    .signup-box button {
+      width: 100%;
+      padding: 12px;
+      background: #003580;
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+
+    .signup-box button:hover {
+      background: #00295e;
+    }
+
+    .signup-box p {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .signup-box a {
+      color: #003580;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    @media(max-width: 768px) {
+      .left {
+        display: none;
+      }
+      .right {
+        flex: 1;
+        background: #fff;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="left"></div>
+
+
+  <div class="right">
+    <div class="signup-box">
+      <h2>Sign Up</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Mobile Number" required>
+        <input type="password" placeholder="Password" required>
+        <input type="password" placeholder="Confirm Password" required>
+        <button type="submit">Create Account</button>
+      </form>
+      <p>Already have an account? <a href="#">Login</a></p>
+    </div>
+  </div>
+</body>
+</html>

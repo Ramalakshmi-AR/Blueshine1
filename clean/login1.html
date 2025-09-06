@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Successful - Cleaning Service</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .success-box {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 450px;
+      width: 100%;
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .success-box img {
+      width: 90px;
+      margin-bottom: 20px;
+    }
+
+    .success-box h2 {
+      color: #28a745;
+      margin-bottom: 10px;
+    }
+
+    .success-box p {
+      color: #555;
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+
+    .success-box button {
+      padding: 12px 20px;
+      background: #003580;
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .success-box button:hover {
+      background: #00295e;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="success-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/845/845646.png" alt="Success">
+    <h2>Login Successful!</h2>
+    <p>Welcome back, <strong>John</strong>. You have successfully logged into your Cleaning Services account.</p>
+    <button onclick="window.location.href='dashboard.html'">Go to Dashboard</button>
+  </div>
+</body>
+</html>

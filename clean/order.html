@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmation - Cleaning Service</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .confirmation-box {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 550px;
+      width: 100%;
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .confirmation-box img {
+      width: 90px;
+      margin-bottom: 20px;
+    }
+
+    .confirmation-box h2 {
+      color: #003580;
+      margin-bottom: 10px;
+    }
+
+    .confirmation-box p {
+      color: #555;
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+
+    .order-details {
+      text-align: left;
+      margin-top: 20px;
+      background: #f9fbff;
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid #e3e6ed;
+    }
+
+    .order-details h3 {
+      margin-bottom: 10px;
+      color: #003580;
+      font-size: 18px;
+    }
+
+    .order-details p {
+      margin: 6px 0;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .confirmation-box button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      background: #003580;
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .confirmation-box button:hover {
+      background: #00295e;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="confirmation-box">
+    <img src="https://cdn-icons-png.flaticon.com/512/845/845646.png" alt="Success">
+    <h2>Thank You for Your Booking!</h2>
+    <p>Your order has been confirmed. A team member will contact you shortly.</p>
+
+    <div class="order-details">
+      <h3>Order Details</h3>
+      <p><strong>Client:</strong> John Alvarez</p>
+      <p><strong>Service:</strong> One-Time Deep Cleaning</p>
+      <p><strong>Date:</strong> 10th September 2025</p>
+      <p><strong>Time:</strong> 10:00 AM</p>
+      <p><strong>Duration:</strong> 4 Hours</p>
+      <p><strong>Location:</strong> 123, Green Street, Coimbatore</p>
+    </div>
+
+    <button onclick="window.location.href='dashboard.html'">Go to Dashboard</button>
+  </div>
+</body>
+</html>
